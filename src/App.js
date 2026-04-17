@@ -72,7 +72,7 @@ function App() {
       <h2 className='HDNG'>User Management App</h2>
 
       <Adduser onAdd={handleAddUser}/>
-      <SearchBar onSearch={handleAddUser}/>
+      <SearchBar onSearch={handleSearch}/>
 
       {loading && <p>Loading...</p>}
       {error && <p>{error}</p>}
